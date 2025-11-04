@@ -1,0 +1,9 @@
+Order ID,Order Date,Ship Date,Ship Mode,Customer ID,Customer Name,Segment,Country,City,State,Postal Code,Region,Product ID,Category,Sub-Category,Product Name,Sales,Quantity,Discount,Profit
+CA-2019-100001,2019-01-03,2019-01-05,Second Class,CG-12520,Claire Gute,Consumer,United States,Henderson,Kentucky,42420,West,FUR-BO-10001798,Furniture,Bookcases,Bush Somerset Collection Bookcase,261.96,2,0.0,41.9136
+CA-2019-100002,2019-03-15,2019-03-20,Standard Class,DV-13045,Darrin Van Huff,Corporate,United States,Los Angeles,California,90036,West,FUR-CH-10000454,Furniture,Chairs,Hon Deluxe Fabric Upholstered Stacking Chairs,731.94,3,0.1,-219.582
+CA-2020-100003,2020-07-08,2020-07-10,Second Class,SO-20335,Sean O'Donnell,Consumer,United States,Fort Lauderdale,Florida,33311,South,OFF-LA-10000240,Office Supplies,Labels,Self-Adhesive Address Labels,14.62,2,0.0,6.871
+CA-2021-100004,2021-11-22,2021-11-24,First Class,BH-11710,Brooke Hernandez,Home Office,United States,New York City,New York,10024,East,TEC-PH-10002275,Technology,Phones,Apple iPhone 12 64GB,799.0,1,0.2,79.9
+CA-2022-100005,2022-05-02,2022-05-06,Standard Class,AB-10115,Andrew Brown,Consumer,United States,Seattle,Washington,98101,West,TEC-CO-10004771,Technology,Copiers,Canon imageCLASS D1620,1199.99,1,0.05,239.998
+CA-2023-100006,2023-08-19,2023-08-22,Standard Class,EM-13895,Emily Marshall,Corporate,United States,Austin,Texas,73301,Central,OFF-ST-10004589,Office Supplies,Storage,Bankers Box Storage,38.7,5,0.15,3.102
+CA-2024-100007,2024-02-13,2024-02-17,Second Class,KM-20020,Kyle Miller,Home Office,United States,Chicago,Illinois,60601,Central,FUR-TA-10001539,Furniture,Tables,Bretford CR4500 Rectangular Table,450.0,1,0.0,-90.0
+CA-2025-100008,2025-09-01,2025-09-04,Second Class,LS-20400,Leah Simmons,Consumer,United States,Miami,Florida,33101,South,TEC-AC-10003321,Technology,Accessories,Logitech MX Master 3 Mouse,99.99,1,0.05,14.9985
