@@ -35,3 +35,5 @@ Synthetic tiny CSVs under `data/samples/`. Replace with your own data by changin
 ## Open
 - Open the `.pbix` (if added later) in Power BI Desktop.
 - If using CSV/XLSX, place them in `./data/` and update data source paths.
+- <img width="1536" height="1024" alt="ChatGPT Image Nov 4, 2025, 09_46_27 PM" src="https://github.com/user-attachments/assets/c6935f61-7591-4d19-85fc-aaac32a30178" />
+
